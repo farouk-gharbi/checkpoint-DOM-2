@@ -1,0 +1,19 @@
+#color-box{
+    width: 200px;
+    height: 200px;
+}
+#change-color-btn{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 50%;
+}
+h1{
+    text-align: center;
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
